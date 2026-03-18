@@ -1,0 +1,24 @@
+[submodule "agent-msg"]
+	path = agent-msg
+	url = git@github.com:Jolley-Unified/agent-msg.git
+[submodule "code-intel"]
+	path = code-intel
+	url = git@github.com:Jolley-Unified/code-intel.git
+[submodule "claude-config"]
+	path = claude-config
+	url = git@github.com:Jolley-Unified/claude-config.git
+[submodule "dictation"]
+	path = dictation
+	url = git@github.com:Jolley-Unified/dictation.git
+[submodule "text-to-speech"]
+	path = text-to-speech
+	url = git@github.com:Jolley-Unified/text-to-speech.git
+[submodule "claude-code"]
+	path = claude-code
+	url = git@github.com:Jolley-Unified/claude-code.git
+[submodule "memory"]
+	path = memory
+	url = git@github.com:Jolley-Unified/memory.git
+[submodule "mlx"]
+	path = mlx
+	url = git@github.com:Jolley-Unified/mlx.git
